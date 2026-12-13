@@ -14,7 +14,7 @@ if total_students > 0 and 0 <= completed_surveys <= total_students:
     else:
             print("Low")
 else:
-    print("invalid number of surveys, cannot exceed students OR")
+    print("Invalid survey data. Please check student and survey counts")
 
 
 

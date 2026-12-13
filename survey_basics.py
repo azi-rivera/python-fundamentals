@@ -6,9 +6,9 @@ survey_closed = True
 remaining_students = total_students - completed_surveys
 completion_rate = (completed_surveys / total_students) * 100
 
-if completion_rate>40:
+if completion_rate<50:
     print("Needs improvement")
-elif completion_rate>70:
+elif completion_rate<80:
     print("Satisfactory")
 else: 
     print("Excellent!")

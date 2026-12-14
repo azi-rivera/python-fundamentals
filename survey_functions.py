@@ -27,11 +27,11 @@ def validate_survey_data(completed_surveys, total_students):
         return False
     else:
         return True
-
-for school in schools:
-   if not validate_survey_data(school["completed_surveys"],school["total_students"]):
-       print(school["name"],"Error, invalid survey data")
-       continue
-   rate = calculate_response_rate(school["completed_surveys"],school["total_students"])
-   classification = classify_response_rate(rate)
-   print(school["name"], rate, classification)
+if __name__ == "__main__":
+    for school in schools:
+        if not validate_survey_data(school["completed_surveys"],school["total_students"]):
+            print(school["name"],"Error, invalid survey data")
+            continue
+        rate = calculate_response_rate(school["completed_surveys"],school["total_students"])
+        classification = classify_response_rate(rate)
+        print(school["name"], rate, classification)
